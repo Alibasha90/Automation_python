@@ -2,7 +2,7 @@ name: Python CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
 
 jobs:
   build:
@@ -24,7 +24,6 @@ jobs:
 
       - name: run python output
         run: |
-          
           python demo.py
 
       
