@@ -1,8 +1,8 @@
 name: Python CI
 
 on:
-  schedule:
-    - cron: '* * * * *'  # Runs every minute
+  push:
+    branches: [ main ]
 
 jobs:
   build:
