@@ -23,6 +23,7 @@ jobs:
 
       - name: run python output
         run: |
+          pwd
           python demo.py
 
       
