@@ -23,7 +23,7 @@ jobs:
 
       - name: run python output
         run: |
-          pwd
+          ../src/
           python demo.py
 
       
